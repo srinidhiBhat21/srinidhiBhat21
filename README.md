@@ -1,5 +1,4 @@
-## Hi there 👋
-## I'm Srinidhi Bhat✨
+## Hi there 👋 I'm Srinidhi Bhat✨
 
 Interested in Data Science, Data Visualizations, Machine Learning concepts.💻<br/>
 Learning and Practicing fundamental programming concepts.🧠<br/>
