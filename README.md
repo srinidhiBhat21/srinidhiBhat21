@@ -7,7 +7,7 @@ Aspires to lead social media teams with a focus on videography skills.📸<br/>
 LinkedIn - (https://www.linkedin.com/in/srinidhi--bhat/)<br/>
 
 # 💫 About Me:
-Engineering Student.👨‍🎓<br>Passionate in Data visualization concepts.🚀<br>Love being Productive and Learning new things.✨<br>SQL, Tableau, PowerBI, Pandas, Python.🧠
+Engineering Graduate.👨‍🎓<br>Passionate in Data visualization concepts.🚀<br>Love being Productive and Learning new things.✨<br>SQL, Tableau, PowerBI, Pandas, Python.🧠
 
 
 ## 🌐 Socials:
